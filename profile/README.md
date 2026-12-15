@@ -28,9 +28,3 @@ We like to make post-apocalyptic style 2D/3D games and are already working on so
 - **Website:** [STILL-IN-PROGRESS](https://github.com/doodaduck/)
 - **Email:** doodaduck.co@gmail.com
 - **YouTube / Devlogs:** [Watch Our Devlogs](https://www.youtube.com/@LiteDuck1986)
-
----
-
-<p center>
-  <i>"PS, we are currently looking for more people, who would like to join our team."</i>
-</p>
